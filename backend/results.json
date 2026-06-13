@@ -1,0 +1,215 @@
+{
+  "meeting_id": "4f3b4b8b-0396-4934-b5f0-8d8c4c99242c",
+  "llm": "groq/llama-3.1-8b-instant",
+  "qa_pairs": [
+    {
+      "question": "What is the current position of the team in the points table?",
+      "expected_answer": "Currently, we're fourth on the points table.",
+      "relevant_keywords": [
+        "points",
+        "table"
+      ]
+    },
+    {
+      "question": "Who suggested organizing additional batting sessions focused on rotating strike against spin bowlers?",
+      "expected_answer": "Vikram, I'd to organize additional batting sessions focused on rotating strike against spin bowlers.",
+      "relevant_keywords": [
+        "Vikram",
+        "batting"
+      ]
+    },
+    {
+      "question": "What is the economy rate of the lead spinners during the last four matches?",
+      "expected_answer": "Our lead spinners economy rate is nearly nine runs per over during the last four matches.",
+      "relevant_keywords": [
+        "economy",
+        "spinners"
+      ]
+    },
+    {
+      "question": "What is the strategy for the next match against Bangalore?",
+      "expected_answer": "If we dismiss their openers early, their middle order becomes vulnerable.",
+      "relevant_keywords": [
+        "Bangalore",
+        "strategy"
+      ]
+    },
+    {
+      "question": "Who is the player with a hamstring concern?",
+      "expected_answer": "One concern is our all-rounder Raj.",
+      "relevant_keywords": [
+        "Raj",
+        "hamstring"
+      ]
+    },
+    {
+      "question": "What is the task assigned to Neha, the data analyst?",
+      "expected_answer": "Neha, data analyst, Generate detailed performance report for middle order batsmen.",
+      "relevant_keywords": [
+        "Neha",
+        "analyst"
+      ]
+    },
+    {
+      "question": "What is the instruction given to the team before ending the meeting?",
+      "expected_answer": "Let's complete these tasks before our next review meeting.",
+      "relevant_keywords": [
+        "meeting",
+        "tasks"
+      ]
+    }
+  ],
+  "retrieval": {
+    "avg_precision_at_k": 0.4571,
+    "avg_recall_at_k": 0.6619,
+    "hit_rate": 0.7143,
+    "top_k": 5,
+    "per_question": [
+      {
+        "question": "What is the current position of the team in the points table?",
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit": false,
+        "relevant_retrieved": 0,
+        "total_relevant": 1
+      },
+      {
+        "question": "Who suggested organizing additional batting sessions focused on rotating strike against spin bowlers?",
+        "precision_at_k": 1.0,
+        "recall_at_k": 0.8333,
+        "hit": true,
+        "relevant_retrieved": 5,
+        "total_relevant": 6
+      },
+      {
+        "question": "What is the economy rate of the lead spinners during the last four matches?",
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "hit": true,
+        "relevant_retrieved": 3,
+        "total_relevant": 3
+      },
+      {
+        "question": "What is the strategy for the next match against Bangalore?",
+        "precision_at_k": 0.0,
+        "recall_at_k": 0.0,
+        "hit": false,
+        "relevant_retrieved": 0,
+        "total_relevant": 1
+      },
+      {
+        "question": "Who is the player with a hamstring concern?",
+        "precision_at_k": 0.8,
+        "recall_at_k": 0.8,
+        "hit": true,
+        "relevant_retrieved": 4,
+        "total_relevant": 5
+      },
+      {
+        "question": "What is the task assigned to Neha, the data analyst?",
+        "precision_at_k": 0.6,
+        "recall_at_k": 1.0,
+        "hit": true,
+        "relevant_retrieved": 3,
+        "total_relevant": 3
+      },
+      {
+        "question": "What is the instruction given to the team before ending the meeting?",
+        "precision_at_k": 0.2,
+        "recall_at_k": 1.0,
+        "hit": true,
+        "relevant_retrieved": 1,
+        "total_relevant": 1
+      }
+    ]
+  },
+  "rag": {
+    "avg_faithfulness": 0.6714,
+    "avg_answer_relevancy": 0.6714,
+    "per_question": [
+      {
+        "question": "What is the current position of the team in the points table?",
+        "answer_preview": "We're currently fourth on the points table, having won five and lost three matches after eight games...",
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0
+      },
+      {
+        "question": "Who suggested organizing additional batting sessions focused on rotating strike against spin bowlers?",
+        "answer_preview": "I'm not aware of any specific information about who suggested organizing additional batting sessions...",
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.3
+      },
+      {
+        "question": "What is the economy rate of the lead spinners during the last four matches?",
+        "answer_preview": "Our lead spinners' economy rate is nearly nine runs per over during the last four matches. Neha's da...",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7
+      },
+      {
+        "question": "What is the strategy for the next match against Bangalore?",
+        "answer_preview": "To prepare for the next match against Bangalore, we should focus on dismissing their top three batsm...",
+        "faithfulness": 0.7,
+        "answer_relevancy": 0.7
+      },
+      {
+        "question": "Who is the player with a hamstring concern?",
+        "answer_preview": "I'm not aware of any specific information about a player with a hamstring concern. Can you provide m...",
+        "faithfulness": 0.0,
+        "answer_relevancy": 0.3
+      },
+      {
+        "question": "What is the task assigned to Neha, the data analyst?",
+        "answer_preview": "Neha, the data analyst, is tasked with generating a detailed performance report for middle order bat...",
+        "faithfulness": 1.0,
+        "answer_relevancy": 1.0
+      },
+      {
+        "question": "What is the instruction given to the team before ending the meeting?",
+        "answer_preview": "Let's complete these tasks before our next review meeting. Thank you, everyone....",
+        "faithfulness": 1.0,
+        "answer_relevancy": 0.7
+      }
+    ]
+  },
+  "smoke_test": {
+    "overall_passed": true,
+    "questions_tested": 7,
+    "per_question": [
+      {
+        "question": "What is the current position of the team in the points table?",
+        "passed": true,
+        "answer_preview": "We're currently fourth on the points table, having won five and lost three matches after eight match..."
+      },
+      {
+        "question": "Who suggested organizing additional batting sessions focused on rotating strike against spin bowlers?",
+        "passed": true,
+        "answer_preview": "I'm not aware of any information on who suggested organizing additional batting sessions focused on ..."
+      },
+      {
+        "question": "What is the economy rate of the lead spinners during the last four matches?",
+        "passed": true,
+        "answer_preview": "Our lead spinners' economy rate is nearly nine runs per over during the last four matches...."
+      },
+      {
+        "question": "What is the strategy for the next match against Bangalore?",
+        "passed": true,
+        "answer_preview": "Our strategy for the next match against Bangalore is to dismiss their openers early to make their mi..."
+      },
+      {
+        "question": "Who is the player with a hamstring concern?",
+        "passed": true,
+        "answer_preview": "I'm not aware of any current information about a specific player with a hamstring concern...."
+      },
+      {
+        "question": "What is the task assigned to Neha, the data analyst?",
+        "passed": true,
+        "answer_preview": "Neha, the data analyst, is tasked with generating detailed performance reports for middle order bats..."
+      },
+      {
+        "question": "What is the instruction given to the team before ending the meeting?",
+        "passed": true,
+        "answer_preview": "Let's complete these tasks before our next review meeting...."
+      }
+    ]
+  }
+}

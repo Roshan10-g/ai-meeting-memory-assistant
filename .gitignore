@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+
+# Environment variables — never commit API keys
+.env
+.env.local
+.env.*.local
+backend/.env
+backend/services/.env
+
+# ChromaDB (vector store — too large for git, regenerate by re-uploading)
+backend/chroma_db/
+
+# SQLite database (meeting metadata)
+backend/*.db
+backend/*.sqlite
+
+# ML model cache (downloaded automatically on first run)
+backend/models/
+.cache/
+~/.cache/huggingface/
+
+# Node / Next.js
+frontend-new/node_modules/
+frontend-new/.next/
+frontend-new/out/
+frontend-new/.vercel/
+frontend-new/npm-debug.log*
+frontend-new/yarn-debug.log*
+frontend-new/yarn-error.log*
+
+# Uploaded audio files (user data — do not commit)
+backend/uploads/
+backend/temp/
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.webm
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Root level
+node_modules/
+meetings/
+venv/
+chroma_db/
+
+backend/static/
+backend/staticcls/
